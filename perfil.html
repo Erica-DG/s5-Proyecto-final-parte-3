@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AO3</title>
+    <link rel="stylesheet" href="perfil.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    
+    <nav>
+        
+        <a href="#"class="logo">
+            <video id="logovideo" autoplay muted playsinline>
+                <source src="assents/logotipo archivos.mp4"type="video/mp4">
+            </video>
+            <img src="assents/logotipo archivos.png"id="logoimg"alt="logo">
+        </a>
+        <div class="nav-right">
+            <ul class="menu">
+                <li><a href="inicio.html">HOME</a></li>
+                <li><a href="#">CREAR</a></li>
+                <li><a href="usuario.html">USUARIO</a></li>
+                <li><a href="#Contacto">CONTACTO</a></li>
+
+            </ul>
+            </a>
+
+            <div class="header-actions">
+                <button class="theme-toggle" id="theme-btn">🌙</button>
+            </div>
+                
+            <form class="search-container">
+                <img src="assents/icono busqueda.svg"class="icono-buscar"alt="buscar">
+                <input type="text"planceholder="Buscar">
+            </form>
+
+        </div>
+        
+    </nav>
+
+    <div class="perfil">
+        <div class="foto">
+            <img src="assents/perfil.png"alt="foto-perfil">
+        </div>
+        <div class="information">
+            <ul>
+                <h1>USERNAME</h1>
+                <p>blablablablablalblablalblalblablalblalblabllablabllablabl</p>
+                <p>Archivos: 0 Seguidores: 0 Publicaciones: 0</p>
+            </ul>
+        </div>
+        
+    </div>
+
+    <div class="mas-datos">
+        <div class="barra"> 
+            <h2>ARCHIVOS PUBLICOS</h2>
+        </div>
+        <div class="carrusel-container">
+            <button class="flecha izquierda" onclick="mover(-1)">❮</button>
+
+            <div class="carrusel" id="carrusel">
+                <div class="card">
+                    <img src="assents/archivo_archivo.svg">
+                    <h1>ALWAYS COME BACK </h1>
+                </div>
+                <div class="card">
+                    <img src="assents/archivo_archivo.svg">
+                    <h1>El corre caminos</h1>
+                </div>
+                <div class="card">
+                    <img src="assents/archivo_archivo.svg">
+                    <h1>Nose que mas poner</h1>
+                </div>
+                <div class="card">
+                    <img src="assents/archivo_archivo.svg">
+                    <h1>Arremángala...</h1>
+                </div>
+                <div class="card">
+                    <img src="assents/Mwuehehehe Cat.jfif">
+                    <h1>Si que estas aburrido</h1>
+                </div>
+            </div>
+
+            <button class="flecha derecha" onclick="mover(1)">❯</button>
+        </div>
+    </div>
+
+    
+    <footer class="footer" id="Contacto">
+        <div class="container">
+            <div class="archivos">
+                <h2>
+                    Sobre AO3
+                </h2>
+                <li><a href="https://archiveofourown.org/site_map">Mapa del sitio<i class="mapa"></i></a></li>
+                <li><a href="https://archiveofourown.org/diversity">Declaración de diversidad<i class="declaracin"></i></a></li>
+                <li><a href="https://archiveofourown.org/tos">Termino de servicio<i class="termino"></i></a></li>
+                <li><a href="https://archiveofourown.org/content">Política de contenido<i class="politica"></i></a></li>
+                <li><a href="https://archiveofourown.org/privacy">Política de privacidad<i class="privacidad"></i></a></li>
+                <li><a href="https://archiveofourown.org/dmca">Política DMCA<i class="dmca"></i></a></li>
+                <li><a href="https://www.otwstatus.org/">Estado del sitio<i class="sitio"></i></a></li>
+
+            </div>
+
+            <div class="reportes">
+                <h1>Contáctenos</h1>
+                <div class="social-links">
+                    <li><a href="https://archiveofourown.org/abuse_reports/new">Reportar Abuso<i class="reportar-abuso"></i></a></li>
+                    <li><a href="https://archiveofourown.org/support">Soporte Tecnico y Comentarios<i class="tecnico"></i></a></li>
+                </div>                 
+            </div> 
+
+        </div>
+    </footer>
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

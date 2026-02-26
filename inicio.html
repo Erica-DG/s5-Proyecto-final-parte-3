@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AO3</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    
+    <nav>
+        
+        <a href="#"class="logo">
+            <video id="logovideo" autoplay muted playsinline>
+                <source src="assents/Sin título.mp4"type="video/mp4">
+            </video>
+            <img src="assents/titulo de ao3.jpg"id="logoimg"alt="logo">
+        </a>
+        <div class="nav-right">
+            <ul class="menu">
+                <li><a href="inicio.html">HOME</a></li>
+                <li><a href="#">CREAR</a></li>
+                <li><a href="usuario.html">USUARIO</a></li>
+                <li><a href="#Contacto">CONTACTO</a></li>
+            </ul>
+            </a>
+
+            <div class="header-actions">
+                <button class="theme-toggle" id="theme-btn">🌙</button>
+            </div>
+                
+            <form class="search-container">
+                <img src="assents/icono busqueda.svg"class="icono-buscar"alt="buscar">
+                <input type="text"planceholder="Buscar">
+            </form>
+        </div>
+        
+    </nav>   
+
+
+    <header class="hola">
+        <div class="img-text">
+            <img src="assents/logotipo ao3_logo.svg" alt="logo-AO3">
+            <p>
+                El propósito principal de Archive 
+                of Our Own (AO3) es servir como 
+                un repositorio digital sin fines de 
+                lucro, creado por y para fans, 
+                dedicado a preservar y alojar 
+                fanfiction, fanart, podfics y otras 
+                obras transformativas. Su 
+                objetivo es proteger la libertad 
+                de expresión creativa contra la 
+                censura y la explotación 
+                comercial.
+            </p>
+        </div>
+    </header>
+
+    <div class="usuarios">
+        <h1>
+            más de 77.050 fandoms / 10.170.000 usuarios / 16.950.000 obras
+        </h1>
+    </div>
+
+    <div class="carrusel-container">
+        <button class="flecha izquierda" onclick="mover(-1)">❮</button>
+
+        <div class="carrusel" id="carrusel">
+            <div class="card">
+                <img src="assents/archivo_archivo.svg">
+                <h1>All the Days I Let.... </h1>
+            </div>
+            <div class="card">
+                <img src="assents/jack the ripper.jfif">
+                <h1>Homicide</h1>
+            </div>
+            <div class="card">
+                <img src="assents/archivo_archivo.svg">
+                <h1>RUN</h1>
+            </div>
+            <div class="card">
+                <img src="assents/archivo_archivo.svg">
+                <h1>¿Que busca?</h1>
+            </div>
+            <div class="card">
+                <img src="assents/archivo_archivo.svg">
+                <h1>Aqui no hay nada</h1>
+            </div>
+            <div class="card">
+                <img src="assents/Mwuehehehe Cat.jfif">
+                <h1>Te dije</h1>
+            </div>
+        </div>
+
+        <button class="flecha derecha" onclick="mover(1)">❯</button>
+    </div>
+    
+    <div class="favoritos">
+        <h1>Encuentra tus FAVORITOS</h1>
+        <div class="text-text">
+            <div class="izquierda" >
+                <ul>
+                    <li><a href="https://archiveofourown.org/media">All Fandoms<i class="sitio"></i></a></li>
+                    <li><a href="https://archiveofourown.org/media/Books%20*a*%20Literature/fandoms">Books & Literature<i class="sitio"></i></a></li>
+                    <li><a href="hhttps://archiveofourown.org/media/Celebrities%20*a*%20Real%20People/fandoms">Celebrities & Real People<i class="sitio"></i></a></li>
+                    <li><a href="https://archiveofourown.org/media/Music%20*a*%20Bands/fandoms">Music & Bands<i class="sitio"></i></a></li>
+                    <li><a href="https://archiveofourown.org/media/Theater/fandoms">Theater<i class="sitio"></i></a></li>
+                    <li><a href="https://archiveofourown.org/media/Video%20Games/fandoms">Video Games<i class="sitio"></i></a></li>
+                </ul>
+
+
+            </div>
+            <div class="derecha">
+                <ul>
+                    <li><a href="https://archiveofourown.org/media/Anime%20*a*%20Manga/fandoms">Anime & Manga<i class="sitio"></i></a></li>
+                    <li><a href="https://archiveofourown.org/media/Cartoons%20*a*%20Comics%20*a*%20Graphic%20Novels/fandoms">Cartoons & Comics & Graphic Novels<i class="sitio"></i></a></li>
+                    <li><a href="https://archiveofourown.org/media/Movies/fandoms">Movies<i class="sitio"></i></a></li>
+                    <li><a href="hhttps://archiveofourown.org/media/Other%20Media/fandoms">Other Media<i class="sitio"></i></a></li>
+                    <li><a href="https://archiveofourown.org/media/TV%20Shows/fandoms">TV Shows<i class="sitio"></i></a></li>
+                    <li><a href="https://archiveofourown.org/media/Uncategorized%20Fandoms/fandoms">Uncategorized Fandoms<i class="sitio"></i></a></li>
+                </ul>    
+            </div>   
+        
+        </div>    
+   </div>
+
+   <header class="puedes">
+        <h1>Con una cuenta AO3, puedes:</h1>
+            
+            <ul class="opciones">
+                <li>Comparte tus propios fanworks</li>
+                <li>Reciba notificaciones cuando sus trabajos, series o usuarios favoritos se actualicen</li>
+                <li>Participa en desafíos</li>
+                <li><p>Realice un seguimiento de los trabajos que ha visitado y</p> 
+                        <p>de los trabajos que desea consultar más tarde</p></li>
+            </ul>
+            
+        <p>        
+            Puede unirse recibiendo una invitación de nuestra cola de invitaciones automatizada.
+        </p> 
+        <p>¡todos los fans y fanworks son bienvenidos!</p> 
+        <form action="/login" method="post">
+        
+                <button class="secondary" type="button" onclick="window.location.href='/usuario.html'">
+                    Registrarse
+                </button>
+        </form>
+   </header>
+
+   
+
+
+    <footer class="footer" id="Contacto">
+        <div class="container">
+            <div class="archivos">
+                <h2>
+                    Sobre AO3
+                </h2>
+                <li><a href="https://archiveofourown.org/site_map">Mapa del sitio<i class="mapa"></i></a></li>
+                <li><a href="https://archiveofourown.org/diversity">Declaración de diversidad<i class="declaracin"></i></a></li>
+                <li><a href="https://archiveofourown.org/tos">Termino de servicio<i class="termino"></i></a></li>
+                <li><a href="https://archiveofourown.org/content">Política de contenido<i class="politica"></i></a></li>
+                <li><a href="https://archiveofourown.org/privacy">Política de privacidad<i class="privacidad"></i></a></li>
+                <li><a href="https://archiveofourown.org/dmca">Política DMCA<i class="dmca"></i></a></li>
+                <li><a href="https://www.otwstatus.org/">Estado del sitio<i class="sitio"></i></a></li>
+
+            </div>
+
+            <div class="reportes">
+                <h1>Contáctenos</h1>
+                <div class="social-links">
+                    <li><a href="https://archiveofourown.org/abuse_reports/new">Reportar Abuso<i class="reportar-abuso"></i></a></li>
+                    <li><a href="https://archiveofourown.org/support">Soporte Tecnico y Comentarios<i class="tecnico"></i></a></li>
+                </div>                 
+            </div> 
+
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

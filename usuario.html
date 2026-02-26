@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login de usuario</title>
+    <link rel="stylesheet" href="usuario-style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    <div class="titulo">
+        <h1>¿No tienes cuenta?</h1>
+        <h2>VAMOS</h2>
+    </div>
+    <form action="/login" method="post" id="formRegistro">
+        <div class="perfil">
+            <img src="assents/firma ao3_logo.png" alt="foto de perfil"></img>
+         </div>
+        <div class="contenedor">
+            <label for="name">Nombre de usuario:</label>
+            <input type="text" id="username" name="username" required>
+            <br>
+            <label for="email">Email:</label>
+            <input type="text" id="email" name="email" required>
+            <br>
+            <label for="password">Contraseña:</label>
+            <input type="password" id="password" name="password" required>
+            <br>
+            <div>
+                <button class="primary">Iniciar sesión</button>
+                <button class="secondary" type="button" onclick="window.location.href='perfil.html'">
+                    Registrarse
+                </button>
+
+            </div>
+        </div>
+    </form>
+
+</body>
+</html>

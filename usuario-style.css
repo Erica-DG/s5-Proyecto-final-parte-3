@@ -1,0 +1,99 @@
+:root {
+  --primary-color:#980404;
+  --secundary-color: #999;
+  --text-color: #111111;
+}
+
+body{
+  background-image: url("assents/fondo\ ao3.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.titulo {
+  text-align: center;
+  color: #fdfdfd;
+  font-family: "Georgia";
+}
+h2 {
+  font-size: 50px;
+}
+
+.perfil img {
+  width: 120px;
+  height: auto;
+  display: flex;
+  flex-direction: center;
+  justify-content: center;
+  margin-bottom: 2px;
+}
+
+form {
+  background-color: #980404;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  width: 100%;
+  margin: 2rem auto;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.contenedor {
+  width: 90%;
+  padding: 2rem;
+  align-items: center;
+  justify-content: center;
+  color: #eee;
+  font-family: "Verdana";
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 1rem auto;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+    
+}
+
+.primary {
+  background-color: #20201f;
+  color: #fdfdfd;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 0.7rem;
+  cursor: pointer;
+  width: 40%;
+  margin: 0 auto;
+}
+
+.primary:hover {
+  background-color: #888887;
+}
+
+.secondary {
+  background-color: white;
+  color: var(--primary-color);
+  padding: 10px 15px;
+  border: 2px solid #20201f;
+  border-radius: 0.7rem;
+  cursor: pointer;
+  margin: 0 auto;
+  width: 40%;
+}
+
+.secondary:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
+
